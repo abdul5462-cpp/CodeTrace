@@ -1,0 +1,45 @@
+{
+  "name": "codetrace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack && node scripts/cache.mjs",
+    "start": "serve out",
+    "test": "vitest run tests/unit",
+    "lint": "eslint src",
+    "typecheck": "tsc --noEmit",
+    "e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "serve": "^14.2.8",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@monaco-editor/react": "^4.7.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "framer-motion": "^15.0.3",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.94.0",
+    "lz-string": "^1.5.0",
+    "monaco-editor": "^0.58.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "zustand": "^5.1.0"
+  },
+  "overrides": {
+    "dompurify": "3.5.1"
+  }
+}

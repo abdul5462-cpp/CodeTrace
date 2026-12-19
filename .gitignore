@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+test-results
+playwright-report
+*.tsbuildinfo
+CodeTrace.zip
+next-env.d.ts
+public/monaco
+.env*
