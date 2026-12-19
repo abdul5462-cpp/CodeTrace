@@ -32,7 +32,7 @@ export function Theme() {
 export function Github() {
   return (
     <a
-      href="https://github.com/topics/cpp-visualizer"
+      href="https://github.com/abdul5462-cpp/CodeTrace"
       title="Explore related projects on GitHub"
       target="_blank"
       rel="noreferrer"
